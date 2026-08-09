@@ -4,9 +4,9 @@ A full-stack ERP/CRM operations portal for wholesale and distribution businesses
 
 ## Live Demo
 
-* **Frontend:** `<LIVE_FRONTEND_URL>`
-* **Backend API:** `<LIVE_BACKEND_URL>`
-* **GitHub:** `<GITHUB_REPOSITORY_URL>`
+* **Frontend:** `https://erp-h11kxim3q-pranjal-kumars-projects-b51dc07b.vercel.app`
+* **Backend API:** `https://erp-crm-jke0.onrender.com`
+* **GitHub:** `https://github.com/Generally-general/erp-crm`
 
 ## Test Credentials
 
@@ -425,13 +425,13 @@ JWT_SECRET="your_secure_jwt_secret"
 Create `frontend/.env`:
 
 ```env
-VITE_API_URL="http://localhost:5000/api"
+VITE_API_URL="http://localhost:5000"
 ```
 
 For production:
 
 ```env
-VITE_API_URL="https://your-backend-url/api"
+VITE_API_URL="https://erp-crm-jke0.onrender.com"
 ```
 
 Environment files containing secrets should never be committed to Git.
@@ -498,7 +498,7 @@ npm install
 Create `.env`:
 
 ```env
-VITE_API_URL="http://localhost:5000/api"
+VITE_API_URL="http://localhost:5000"
 ```
 
 Start development server:
@@ -569,7 +569,7 @@ npm run build
 Set:
 
 ```text
-VITE_API_URL=https://your-backend-url/api
+VITE_API_URL=https://erp-crm-jke0.onrender.com
 ```
 
 The generated frontend can then be served using the hosting provider's static site service.
