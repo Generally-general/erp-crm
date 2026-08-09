@@ -646,3 +646,6 @@ Authorization: Bearer <JWT_TOKEN>
 # License
 
 This project was created as a technical assessment project.
+
+# Postman Collection Link
+https://kumarpranjal4-4133279.postman.co/workspace/Pranjal-Kumar's-Workspace~6a72d1d1-7e0c-477b-8d42-c276c5778e71/collection/49344910-4b7df0b0-2e8d-4c2c-be74-d69a3d320448?action=share&creator=49344910
